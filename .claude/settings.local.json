@@ -1,0 +1,36 @@
+{
+    "permissions": {
+        "allow": [
+            "Read .handoff/**",
+            "Read .noindex/**",
+            "Read .agent/**",
+            "Read lib/**",
+            "Read test/**",
+            "Read android/**",
+            "Read ios/**",
+            "Read assets/**",
+            "Read CLAUDE.md",
+            "Read pubspec.yaml",
+            "Write .handoff/**",
+            "Write .noindex/**",
+            "Edit .handoff/**",
+            "Edit .noindex/**",
+            "Bash(flutter *)",
+            "Bash(dart *)",
+            "Bash(ls *)",
+            "Bash(find *)",
+            "Bash(git status *)",
+            "Bash(git diff *)",
+            "Bash(git log *)",
+            "Bash(git add *)",
+            "Bash(git commit *)",
+            "Bash(cat *)",
+            "Bash(mkdir *)"
+        ],
+        "deny": [
+            "Bash(git push *)",
+            "Bash(rm -rf *)",
+            "Bash(git reset --hard *)"
+        ]
+    }
+}
